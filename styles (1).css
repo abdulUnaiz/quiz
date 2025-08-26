@@ -1,0 +1,86 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #00c6ff, #0072ff);
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+.container {
+  width: 90%;
+  max-width: 700px;
+  margin: 50px auto;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.2);
+}
+
+h2 {
+  text-align: center;
+  color: #333;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  margin-bottom: 10px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background-color: #28a745;
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  margin-top: 10px;
+}
+
+button:hover {
+  background-color: #218838;
+}
+
+#loginError {
+  color: red;
+  font-weight: bold;
+  text-align: center;
+}
+
+#timer {
+  text-align: center;
+  font-size: 20px;
+  font-weight: bold;
+  color: #e53935;
+  margin-bottom: 20px;
+}
+
+#quizForm div {
+  background-color: #f3f3f3;
+  border-left: 6px solid #2196F3;
+  padding: 10px 20px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  user-select: none;
+}
+
+label {
+  display: block;
+  margin-top: 5px;
+}
+
+#scoreDisplay {
+  font-size: 22px;
+  font-weight: bold;
+  color: #28a745;
+}
+
+.hidden {
+  display: none;
+}

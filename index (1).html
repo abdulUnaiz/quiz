@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AI Quiz Competition</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div id="login">
+      <h2>Enter Your UID</h2>
+      <input type="text" id="uid" placeholder="Enter UID number" autocomplete="off"/>
+      <button onclick="startQuiz()">Start Quiz</button>
+      <p id="loginError"></p>
+    </div>
+
+    <div id="quiz" class="hidden">
+      <h2>AI Quiz</h2>
+      <div id="timer">Time Left: 10:00</div>
+      <form id="quizForm"></form>
+      <button onclick="submitQuiz()">Submit Quiz</button>
+    </div>
+
+    <div id="result" class="hidden">
+      <h2>Your Score: <span id="scoreDisplay"></span></h2>
+      <button onclick="showLeaderboard()">Show Leaderboard</button>
+    </div>
+
+    <div id="leaderboard" class="hidden">
+      <h2>Leaderboard</h2>
+      <ol id="leaderboardList"></ol>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
